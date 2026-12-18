@@ -568,3 +568,8 @@ figure.cell figcaption { z-index: 1; }
 .ct__status { margin-top: auto !important; padding-top: 18px; font-size: 12px; color: var(--gray); border-top: 0; }
 .ct__foot { padding: 22px 0 0; font-size: 13px; color: var(--gray); }
 @media (max-width: 760px) { .sheet--ct { grid-template-columns: 1fr; } }
+
+/* K-STAR 명예의 전당 동판 */
+.hof { margin: 22px 0 0; max-width: 420px; }
+.hof img { display: block; width: 100%; height: auto; border-radius: 4px; }
+.hof figcaption { margin-top: 8px; font-size: 12px; color: var(--ink-2); }
