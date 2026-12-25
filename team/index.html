@@ -112,6 +112,12 @@
 .poster-figure video { display: block; width: min(100%, 300px); height: auto; aspect-ratio: 9 / 16; margin: 0 auto 12px; background: #0B0F1C; object-fit: cover; }
 #mentoring .poster-figure figcaption { text-decoration: none; color: var(--gray); }
 #mentoring .ptitle__award { display: inline-block; margin-top: 10px; }
+
+/* 명찰 6장 → 표지 카드는 가로 띠 */
+.mini--seal { grid-column: 1 / -1; aspect-ratio: auto; height: 64px; }
+.mini--seal i { width: 4.5%; }
+.mini--seal strong { top: 50%; left: 8%; transform: translateY(-50%); font-size: 19px; }
+.mini--seal small { bottom: auto; top: 50%; left: auto; right: 5%; transform: translateY(-50%); font-size: 12px; }
 </style>
 </head>
 <body>
@@ -147,18 +153,16 @@
 <!-- ───────── 01 About ───────── -->
 <section class="spread about" id="about">
   <div class="about__left">
-    <div class="deck reveal" aria-label="팀원 명찰 8장">
+    <div class="deck reveal" aria-label="팀원 명찰 6장">
       <div class="mini mini--lead"><i></i><span>NO.01</span><u class="mini__ph"><img src="assets/img/members/jeon.jpg?v=20261123c" alt="전상훈" loading="lazy" decoding="async"></u><b>전상훈</b><em>팀장</em></div>
       <div class="mini"><i></i><span>NO.02</span><u class="mini__ph"><img src="assets/img/members/jang.jpg?v=20261123c" alt="장원준" loading="lazy" decoding="async"></u><b>장원준</b><em>팀원</em></div>
       <div class="mini"><i></i><span>NO.03</span><u class="mini__ph"><img src="assets/img/members/kim.jpg?v=20261123c" alt="김형우" loading="lazy" decoding="async"></u><b>김형우</b><em>팀원</em></div>
       <div class="mini"><i></i><span>NO.04</span><u class="mini__ph"><img src="assets/img/members/choi.jpg?v=20261123c" alt="최병재" loading="lazy" decoding="async"></u><b>최병재</b><em>팀원</em></div>
-      <div class="mini"><i></i><span>NO.05</span><u class="mini__ph"><img src="assets/img/members/nam.jpg?v=20261123c" alt="남재현" loading="lazy" decoding="async"></u><b>남재현</b><em>팀원</em></div>
-      <div class="mini"><i></i><span>NO.06</span><u class="mini__ph"><img src="assets/img/members/yoo.jpg?v=20261123c" alt="유지호" loading="lazy" decoding="async"></u><b>유지호</b><em>팀원</em></div>
-      <div class="flip" role="button" tabindex="0" aria-pressed="false" aria-label="정명현 명찰 뒤집기"><span class="smoke smoke--back" aria-hidden="true"><i style="--x:-8%;--d:0s;--s:1.0"></i><i style="--x:12%;--d:1.1s;--s:0.8"></i><i style="--x:34%;--d:2.3s;--s:1.15"></i><i style="--x:58%;--d:0.6s;--s:0.9"></i><i style="--x:82%;--d:1.7s;--s:1.05"></i><i style="--x:104%;--d:2.9s;--s:0.85"></i><i style="--x:-12%;--d:3.4s;--s:0.7"></i><i style="--x:96%;--d:0.3s;--s:0.75"></i><i style="--x:46%;--d:3.9s;--s:1.0"></i><i style="--x:22%;--d:4.6s;--s:0.7"></i></span><div class="flip__in"><div class="mini flip__front"><i></i><span>NO.07</span><u class="mini__ph"><img src="assets/img/members/jungf.jpg?v=20261123e" alt="정명현" loading="lazy" decoding="async"><s class="flip__hint">TAP ↻</s></u><b>정명현</b><em>팀원</em></div><div class="flip__back"><div class="mini mini--aura"><i></i><span>NO.∞</span><u class="mini__ph mini__ph--aura"><img src="assets/img/members/jung.png?v=20261123c" alt="정명현, 지상 최강의 생물 모드" loading="lazy" decoding="async"><s class="mini__tag">지상 최강의 생물</s><q class="mini__fx" aria-hidden="true">쿠구구구</q></u><b>정</b><em>최강</em></div></div></div><span class="smoke smoke--front" aria-hidden="true"><i style="--x:-6%;--d:0.4s;--s:0.8"></i><i style="--x:106%;--d:1.9s;--s:0.8"></i><i style="--x:-10%;--d:3.1s;--s:0.6"></i><i style="--x:110%;--d:4.2s;--s:0.6"></i></span><b class="flip__flash" aria-hidden="true"></b></div>
-      <div class="mini"><i></i><span>NO.08</span><u class="mini__ph"><img src="assets/img/members/lee.jpg?v=20261123f" alt="이가연" loading="lazy" decoding="async"></u><b>이가연</b><em>팀원</em></div>
-      <div class="mini mini--seal" aria-hidden="true"><i></i><strong>문제적<br>사람들</strong><small>똑바로 해라.</small></div>
+      <div class="flip" role="button" tabindex="0" aria-pressed="false" aria-label="정명현 명찰 뒤집기"><span class="smoke smoke--back" aria-hidden="true"><i style="--x:-8%;--d:0s;--s:1.0"></i><i style="--x:12%;--d:1.1s;--s:0.8"></i><i style="--x:34%;--d:2.3s;--s:1.15"></i><i style="--x:58%;--d:0.6s;--s:0.9"></i><i style="--x:82%;--d:1.7s;--s:1.05"></i><i style="--x:104%;--d:2.9s;--s:0.85"></i><i style="--x:-12%;--d:3.4s;--s:0.7"></i><i style="--x:96%;--d:0.3s;--s:0.75"></i><i style="--x:46%;--d:3.9s;--s:1.0"></i><i style="--x:22%;--d:4.6s;--s:0.7"></i></span><div class="flip__in"><div class="mini flip__front"><i></i><span>NO.05</span><u class="mini__ph"><img src="assets/img/members/jungf.jpg?v=20261123e" alt="정명현" loading="lazy" decoding="async"><s class="flip__hint">TAP ↻</s></u><b>정명현</b><em>팀원</em></div><div class="flip__back"><div class="mini mini--aura"><i></i><span>NO.∞</span><u class="mini__ph mini__ph--aura"><img src="assets/img/members/jung.png?v=20261123c" alt="정명현, 지상 최강의 생물 모드" loading="lazy" decoding="async"><s class="mini__tag">지상 최강의 생물</s><q class="mini__fx" aria-hidden="true">쿠구구구</q></u><b>정</b><em>최강</em></div></div></div><span class="smoke smoke--front" aria-hidden="true"><i style="--x:-6%;--d:0.4s;--s:0.8"></i><i style="--x:106%;--d:1.9s;--s:0.8"></i><i style="--x:-10%;--d:3.1s;--s:0.6"></i><i style="--x:110%;--d:4.2s;--s:0.6"></i></span><b class="flip__flash" aria-hidden="true"></b></div>
+      <div class="mini"><i></i><span>NO.06</span><u class="mini__ph"><img src="assets/img/members/lee.jpg?v=20261123f" alt="이가연" loading="lazy" decoding="async"></u><b>이가연</b><em>팀원</em></div>
+      <div class="mini mini--seal" aria-hidden="true"><i></i><strong>문제적 사람들</strong><small>똑바로 해라.</small></div>
     </div>
-    <p class="deck__alumni reveal"><b>캡스톤(헤드레스트) 참여</b> 김기주 · 조환호 · Deniz Felix Unglaube</p>
+    <p class="deck__alumni reveal"><b>캡스톤(헤드레스트) 참여</b> 김기주 · 조환호 · Deniz Felix Unglaube<br><b>AI 드래프톤 참여</b> 남재현 · 유지호</p>
     <p class="hello reveal">팀 <span class="hello__dash" aria-hidden="true"></span><br><b>문제적 사람들</b>입니다.</p>
     <dl class="contact reveal">
       <div><dt>School</dt><dd>계명대학교 기계공학과</dd></div>
@@ -224,8 +228,6 @@
         <li><span><b>장원준</b> 영상·발표 콘텐츠 제작 · 문서 정리</span><time>안심집 · 드래프톤</time></li>
         <li><span><b>김형우</b> 주거환경 자료 조사 · 아이디어 보완</span><time>안심집</time></li>
         <li><span><b>최병재</b> 제작 일정 조율 · 발표 슬라이드 제작</span><time>안심집</time></li>
-        <li><span><b>남재현</b> AI 설계 패턴 · 정책 도구</span><time>드래프톤</time></li>
-        <li><span><b>유지호</b> 포스터 · 발표 템플릿 · 도식</span><time>드래프톤</time></li>
         <li><span><b>정명현</b> 교구 디자인 · UI/UX 디자인</span><time>자원공유</time></li>
         <li><span><b>이가연</b> 발표자료 제작 · 현장 보조</span><time>자원공유</time></li>
       </ul>
